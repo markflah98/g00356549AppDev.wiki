@@ -1,0 +1,2 @@
+Welcome to the g00356549AppDev wiki!
+This app is to welcome users to the complicated world  of Formula 1 and give them a brief understanding of the sport. There is pages with information on the drivers ant teams, track layouts and live standings. Also, I have included a section on movies about the sport, which help understand the history and rivalry of the sport
